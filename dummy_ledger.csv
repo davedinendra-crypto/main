@@ -1,0 +1,12 @@
+date,account_head,member_id,description,amount,type,mode
+4/1/2024,Cash Balance Opening,,OB Cash,63,CREDIT,CASH
+4/1/2024,Savings Bank A/C,,OB Bank,6010,CREDIT,BANK
+1/10/2026,Printing & Stationery,,Monthly payment,3314,DEBIT,CASH
+1/18/2026,Office Rent,,Monthly payment,3573,DEBIT,CASH
+1/19/2026,Misc Expense,,Monthly payment,2339,DEBIT,CASH
+1/18/2026,Misc Expense,,Monthly payment,3916,DEBIT,CASH
+2/3/2026,Misc Expense,,Monthly payment,1136,DEBIT,CASH
+1/22/2026,Misc Expense,,Monthly payment,3601,DEBIT,CASH
+1/25/2026,Office Rent,,Monthly payment,801,DEBIT,CASH
+2/5/2026,Office Rent,,Monthly payment,3104,DEBIT,CASH
+1/12/2026,Printing & Stationery,,Monthly payment,3044,DEBIT,CASH

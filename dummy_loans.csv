@@ -1,0 +1,6 @@
+loan_id,member_id,principal,interest_rate,tenure_months,start_date,balance,status
+1,1,146368,9.25,12,7/29/2025,117094.4,Active
+2,2,80845,9.25,12,10/22/2025,64676,Active
+3,3,175202,9.25,12,8/26/2025,140161.6,Active
+4,4,140815,9.25,12,12/15/2025,112652,Active
+5,5,183257,9.25,12,12/9/2025,146605.6,Active

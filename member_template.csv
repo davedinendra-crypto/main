@@ -1,0 +1,26 @@
+member_id,name,relation_name,gender,address,mobile,join_date,shares,nominee
+1,Subhash Trivedi,Nanak Ram Trivedi,Male,"Nagrwara, Banswara, Raj.",7597517925,3/31/2000,150,Utpal Trivedi
+9,Keval Krishna Jha,Basant Lal Jha,Male,"Nagrwara, Banswara, Raj.",7890884690,4/1/2000,150,Shahi Kala Jha
+15,Surya Shankar Jha,Namami Shankar Jha,Male,"Nagrwara, Banswara, Raj.",8876543210,5/7/2001,25,Kamesh
+19,Bharat Kumar Pandya,Ranjit Lal Pandya,Male,"Nagrwara, Banswara, Raj.",7793932765,7/20/2002,40,Meena
+28,Hemang Dave,Arvind Dave,Male,"Nagrwara, Banswara, Raj.",8934267541,3/31/2008,150,Rita
+33,Pravina Trivedi,Bal Mukund Trivedi,Male,"Nagrwara, Banswara, Raj.",9829110180,3/31/2008,1,Bal Mukund Trivedi
+41,Hansu Trivedi,Dilip Kumar Trivedi,Female,"Nagrwara, Banswara, Raj.",7765409876,3/31/2008,20,Dilip Kumar
+48,Deepti Jha,Jay Prakash Jha,Female,"Nagrwara, Banswara, Raj.",6583699463,3/31/2008,5,Jay Prakash Jha
+54,Gaurang Jha,Harshad Rai Jha,Male,"Nagrwara, Banswara, Raj.",9414103201,3/31/2008,100,Bhuri
+143,Ramesh Chandra Pandya,Natwar Lal Pandya,Male,"Nagrwara, Banswara, Raj.",8765430987,3/31/2008,10,Gauri
+155,Anjana Nagar,Mukesh Nagar,Female,"Nagrwara, Banswara, Raj.",7645093765,3/31/2008,50,Mukesh
+162,Dhaval Kumar Jha,Parmeshwar Lal Jha,Male,"Nagrwara, Banswara, Raj.",9868476593,3/31/2008,70,Pratiksha
+173,Archana Trivedi,Satish Chandra Trivedi,Female,"Nagrwara, Banswara, Raj.",9929807600,4/1/2011,150,Vini
+188,Utpal Trivedi,Subhash Chandra Trivedi,Male,"Nagrwara, Banswara, Raj.",9636000136,4/1/2011,110,Subhash
+191,Garvit Nagar,Manoj Nagar,Male,"Nagrwara, Banswara, Raj.",9887677213,4/1/2011,75,Pooja
+201,Subhash Chandra Yagnik,Govind Lal Yagnik,Male,"Nagrwara, Banswara, Raj.",7735429876,4/1/2011,150,Pratish
+225,Komal Prakash Pandya ,Khushman Lal Pandya,Male,"Nagrwara, Banswara, Raj.",9413118509,4/1/2011,70,Mita
+242,Alpana Nagar,Shekhar Nagar,Female,"Nagrwara, Banswara, Raj.",9772394848,4/1/2011,150,Shekhar
+265,Rachna Yagnik,Nitin Yagnik,Female,"Nagrwara, Banswara, Raj.",9950563943,4/1/2011,1,Niku
+277,Anuradha Nagar,Vikram Trivedi,Female,"Nagrwara, Banswara, Raj.",9854639276,4/1/2011,30,Vikram
+298,Milap Nagar,Hitesh Pancholi,Male,"Nagrwara, Banswara, Raj.",7564993875,4/1/2015,120,Yogini
+311,Darshna Nagar,Arun Pandya,Female,"Nagrwara, Banswara, Raj.",6759847564,4/1/2015,5,Arun
+323,Ranjana Nagar,Sunil Trivedi,Female,"Nagrwara, Banswara, Raj.",9949874653,4/1/2022,100,Sunil
+410,Anant Yagnik,Lalita Shankar Yagnik,Male,"Nagrwara, Banswara, Raj.",9427089760,4/1/2022,150,Padma
+419,Shalini Nagar,Bhavin Pancholi,Female,"Nagrwara, Banswara, Raj.",9680064210,4/1/2024,25,Chotu

@@ -1,0 +1,11 @@
+member_id,name,address,mobile,join_date,shares,subscription_balance,status
+1,Amit Sharma,"Street 1, Banswara",9829082937,2/6/2024,1100,5793,Active
+2,Priya Patel,"Street 2, Banswara",9829040765,9/11/2023,3700,27298,Active
+3,Rajesh Kumar,"Street 3, Banswara",9829044637,3/20/2024,4300,40577,Active
+4,Suman Singh,"Street 4, Banswara",9829018355,5/18/2023,2900,20260,Active
+5,Vijay Verma,"Street 5, Banswara",9829067710,7/29/2023,1700,42731,Active
+6,Anita Gupta,"Street 6, Banswara",9829055226,5/23/2023,3700,30284,Active
+7,Suresh Joshi,"Street 7, Banswara",9829067596,5/18/2023,3200,19894,Active
+8,Meena Sharma,"Street 8, Banswara",9829082849,4/30/2024,4300,4740,Active
+9,Deepak Lodha,"Street 9, Banswara",9829033712,12/30/2024,3900,26420,Active
+10,Sunita Jain,"Street 10, Banswara",9829057705,7/25/2024,3400,34279,Active
